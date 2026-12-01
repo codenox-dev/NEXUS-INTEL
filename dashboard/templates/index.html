@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#080d14">
+
+    <title>NEXUS // INTEL</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}"
+    >
+</head>
+
+<body>
+
+    <!-- TOP BAR -->
+
+    <header class="topbar">
+
+        <div class="brand">
+            NEXUS <span>// INTEL</span>
+        </div>
+
+        <div class="top-status">
+            <span class="pulse"></span>
+            SYSTEM ONLINE
+        </div>
+
+        <div class="top-right">
+            CYBERSECURITY INTELLIGENCE WORKSTATION
+        </div>
+
+        <button
+            id="theme-toggle"
+            class="theme-toggle"
+            type="button"
+        >
+            ◈ THEMES
+        </button>
+
+    </header>
+
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="side-label">
+            MAIN OPERATIONS
+        </div>
+
+        <button class="nav-item active" data-page="overview">
+            ◈ <span>Overview</span>
+        </button>
+
+        <button class="nav-item" data-page="ip">
+            ◎ <span>IP Intelligence</span>
+        </button>
+
+        <button class="nav-item" data-page="dns">
+            ◉ <span>DNS Recon</span>
+        </button>
+
+        <button class="nav-item" data-page="handles">
+            ⌕ <span>Handle Check</span>
+        </button>
+
+        <button class="nav-item" data-page="files">
+            ▣ <span>File Forensics</span>
+        </button>
+
+        <button class="nav-item" data-page="logs">
+            ▤ <span>Log Analyzer</span>
+        </button>
+
+
+        <div class="sidebar-bottom">
+
+            <div class="side-info">
+                ● ALL SYSTEMS OPERATIONAL
+            </div>
+
+            <div class="side-version">
+                NEXUS VERSION 0.1
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN WORKSPACE -->
+
+    <main>
+
+        <div class="breadcrumb">
+            NEXUS <span>//</span> WORKSPACE
+        </div>
+
+        <section id="workspace">
+            <!-- app.js renders the selected page here -->
+        </section>
+
+
+        <!-- TERMINAL -->
+
+        <section class="terminal">
+
+            <div class="terminal-heading">
+
+                <span>
+                    ◈ NEXUS COMMAND TERMINAL
+                </span>
+
+                <span class="terminal-tag">
+                    LOCAL SESSION
+                </span>
+
+            </div>
+
+            <div
+                id="terminal-output"
+                class="terminal-output"
+            >
+                <p class="term-green">
+                    NEXUS // INTEL TERMINAL INITIALIZED
+                </p>
+
+                <p>
+                    Type <strong>help</strong> to view available commands.
+                </p>
+            </div>
+
+            <form
+                id="terminal-form"
+                class="terminal-input-row"
+            >
+
+                <label for="terminal-input">
+                    root@nexus:~
+                </label>
+
+                <input
+                    type="text"
+                    id="terminal-input"
+                    placeholder="Enter command..."
+                    autocomplete="off"
+                    spellcheck="false"
+                >
+
+                <button type="submit">
+                    EXECUTE
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            <div>
+                NEXUS // INTEL
+            </div>
+
+            <span>
+                CYBERSECURITY INTELLIGENCE WORKSTATION
+            </span>
+
+        </footer>
+
+    </main>
+
+
+    <!-- SCRIPTS -->
+
+    <script src="{{ url_for('static', filename='theme.js') }}"></script>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+
+    <!-- HANDLE CHECK WAS MISSING -->
+    <script src="{{ url_for('static', filename='handle_check.js') }}"></script>
+
+</body>
+</html>
